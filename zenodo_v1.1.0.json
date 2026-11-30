@@ -1,0 +1,36 @@
+{
+  "title": "Moriya-Renormalized Analytical Ladder Dual-Fermion Framework for the Three-Dimensional Hubbard Model Near the Mott Transition: Unified Levels III-IV and Altermagnetic Bilayer-Dimer Edition (v1.1.0)",
+  "upload_type": "software",
+  "access_right": "open",
+  "language": "eng",
+  "license": "mit",
+  "creators": [
+    {
+      "name": "Abdulsater, H.",
+      "affiliation": "Independent Researcher"
+    }
+  ],
+  "description": "<p>Closed, UV-finite, non-singular, and fully deterministic O(N log N) QMC-free diagrammatic extension of single-site Dynamical Mean-Field Theory (DMFT) for the three-dimensional (3D) repulsive Hubbard, multi-orbital Kanamori, and 2-sublattice d-wave altermagnetic / bilayer-dimer models at finite temperature and hole doping (&delta; = 1 &minus; n). Release v1.1.0 extends the Unified Levels III&ndash;IV suite with a full Dual-Boson 2&times;2 sublattice altermagnetic &amp; cooperative optical-phonon pairing engine, convergence fixes for multi-orbital Kanamori charge screening, and non-perturbative benchmark datasets.</p><ul><li><strong>Level III &amp; IV Core (<code>mr_aldf_level3.py</code>, <code>mr_aldf_level4.py</code>):</strong> mIPT-4 impurity closure, UV-regularized rank-2 charge vertices, 3D O(3) bosonic SCSA, TU-SBE E<sub>g</sub> feedback, smooth C<sup>&infin;</sup> Herglotz causality control, Maki-Thompson + Aslamazov-Larkin optics, and 50-digit Schur/Nevanlinna continuation.</li><li><strong>Five Level-IV DLR Pillars (<code>mr_aldf_dlr.py</code>, <code>mr_aldf_level4_dlr.py</code>, <code>mr_aldf_neel.py</code>, <code>mr_aldf_nambu_sc.py</code>, <code>mr_aldf_ed.py</code>, <code>mr_aldf_ed_vertex.py</code>, <code>mr_aldf_track4b.py</code>, <code>mr_aldf_gamma6.py</code>, <code>mr_aldf_kanamori.py</code>):</strong> Sparse odd-symmetric DLR down to T = 0.02t, 3D N&eacute;el AFM &amp; Nambu E<sub>g</sub> ordered-phase solvers, Track IV-B Lehmann ED with Rank-6 SVD vertices, deep-Mott &gamma;<sup>(6)</sup> contractions, and M = 1, 2, 3 Kanamori solvers (patched in v1.1.0 with positive-definite local-TPSC charge screening, &mu;-consistent hybridization updates, and coupled Pulay/DIIS acceleration).</li><li><strong>New in v1.1.0 &mdash; Altermagnetic &amp; Bilayer-Dimer Dual-Boson Module (<code>mr_aldf_altermagnet.py</code>):</strong> 2&times;2 sublattice (A, B) d-wave altermagnetic checkerboard (Model A) and vertical bilayer-dimer (Model B) solvers on DLR grids up to 12&times;12&times;6 (1728 sites), featuring full Dual-Boson inter-sublattice Coulomb V<sub>AB</sub> charge-ladder &amp; CDW diagnostics, self-consistent optical-phonon normal self-energy, and Arnoldi (<code>which='LR'</code>) singlet/triplet Eliashberg eigenvalue extraction.</li></ul><p><strong>AI Assistance Disclosure:</strong> This software release and its accompanying benchmarks were developed collaboratively by the human author using AI assistance for analytical derivation checks, code implementation, and editing. The author takes full responsibility for the final content.</p>",
+  "keywords": [
+    "Hubbard model",
+    "Dual Fermion",
+    "Dynamical Mean-Field Theory (DMFT)",
+    "Mott transition",
+    "Theoretical condensed matter physics",
+    "Moriya regularization",
+    "Self-Consistent Screening Approximation (SCSA)",
+    "Discrete Lehmann Representation (DLR)",
+    "Exact diagonalization",
+    "Kanamori Hamiltonian",
+    "Hund's metal",
+    "Optical conductivity",
+    "Schur-Nevanlinna analytic continuation",
+    "Altermagnetism",
+    "Bilayer superconductor",
+    "Dual Boson",
+    "Electron-phonon coupling",
+    "MAB phases"
+  ],
+  "notes": "Accompanying GitHub repository: https://github.com/hamzaab66/MR_ALDF4. Developed with AI assistance (Gemini 4 Neon); all derivations, numerical implementations, and validation runs were directed and approved by the author.",
+  "version": "1.1.0"
+}
